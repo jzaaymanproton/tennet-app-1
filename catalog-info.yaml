@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: tennet-app-1
+  description: Hello Fred — React + Java + Postgres + Redis
+  annotations:
+    github.com/project-slug: jzaaymanproton/tennet-app-1
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:development/guest
